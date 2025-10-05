@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Autenticación de Datos de Clientes</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="box">
+    <h1>Ingreso de Clientes</h1>
+
+    <!-- IMPORTANTE: onsubmit retorna true/false según las validaciones -->
+    <form id="form" novalidate onsubmit="return validarFormulario(this)">
+      <label for="nombres">Nombres</label>
+      <input id="nombres" name="nombres" />
+
+      <label for="apellidos">Apellidos</label>
+      <input id="apellidos" name="apellidos" />
+
+      <label for="cedula">Cédula</label>
+      <input id="cedula" name="cedula" />
+
+      <label for="email">Correo electrónico</label>
+      <input id="email" name="email" />
+
+      <label for="telefono">Teléfono</label>
+      <input id="telefono" name="telefono" />
+
+      <label for="direccion">Dirección</label>
+      <input id="direccion" name="direccion" />
+
+      <label for="ciudad">Ciudad</label>
+      <select id="ciudad" name="ciudad">
+        <option value="">Seleccione…</option>
+        <option>Manta</option>
+        <option>Portoviejo</option>
+        <option>Quito</option>
+        <option>Guayaquil</option>
+        <option>Cuenca</option>
+      </select>
+
+      <label for="nacimiento">Fecha de nacimiento</label>
+      <input id="nacimiento" name="nacimiento" type="date" />
+
+      <label for="ocupacion">Ocupación / Profesión</label>
+      <input id="ocupacion" name="ocupacion" />
+
+      <label for="genero">Género</label>
+      <select id="genero" name="genero">
+        <option value="">Seleccione…</option>
+        <option>Femenino</option>
+        <option>Masculino</option>
+        <option>Otro</option>
+        <option>Prefiero no decir</option>
+      </select>
+
+      <label>
+        <input type="checkbox" id="terminos" /> Confirmo que la información es verdadera
+      </label>
+
+      <button type="submit">Autenticar</button>
+      <button type="button" id="limpiar" class="btn-secundario">Limpiar</button>
+    </form>
+
+    <div id="resultado" aria-live="polite">
+      <p class="muted">Completa el formulario y presiona “Autenticar”.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
